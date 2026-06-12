@@ -1,0 +1,12 @@
+langchain
+langchain-anthropic
+langchain-openai
+faiss-cpu
+langchain-community
+langgraph
+chromadb
+pypdf
+docx2txt
+python-dotenv
+slack-bolt
+flask
