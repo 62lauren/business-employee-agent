@@ -7,7 +7,7 @@ An internal knowledge assistant for employees. Answers questions from company do
 - **Agent framework**: LangGraph (`create_react_agent` + `MemorySaver`)
 - **LLM**: Claude `claude-sonnet-4-6` via `langchain-anthropic`
 - **Embeddings**: OpenAI `text-embedding-3-small`
-- **Vector store**: Chroma (local, persisted to `vector_store/`)
+- **Vector store**: FAISS (local, persisted to `vector_store/`)
 - **Document loaders**: LangChain community loaders (PDF, DOCX, TXT)
 
 ## Project Structure
